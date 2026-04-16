@@ -1,0 +1,21 @@
+body{
+   /* background-color: # BF BF BF; */
+    background-color: rgb(195, 204, 195);
+    color: cadetblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+H1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    /* Fontes serifadas para titulos - pixel padrão 36 */
+}
+
+p{
+    font-size: 20px;
+    /* pixel padrão 16 */
+}
+
+/* main{
+     font-size 2rem;;
+} */
+

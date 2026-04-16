@@ -1,0 +1,28 @@
+body{
+    background-color: antiquewhite;
+    /*COR DO FUNDO */
+
+    color: rgb(224, 136, 27);
+    /* COR DA LETRA */
+}
+
+p{
+    font-weight: bold;
+    /* ESPESSURA DO TEXTO - 'NEGRITO' */
+    line-height: 200%;;
+}
+
+span{
+    display: block;
+
+    font-style: italic;
+    /* FORMATO DA LETRA */
+
+    text-align: right;
+    /* ALINHAMENTO DO TEXTO */
+}
+
+h1{
+    text-align: center;
+    text-shadow: 5px 5px 5px #fd7945;
+}

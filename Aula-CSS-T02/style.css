@@ -1,0 +1,10 @@
+body{
+    color: rgb(141, 141, 216);
+    background-color: antiquewhite;
+}
+
+h1{
+    color: rgb(red, green, blue);
+    /*       0-255     0-255    0-255 */
+    color:#000000;
+}

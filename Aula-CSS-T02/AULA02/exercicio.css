@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(243, 206, 160);
+    color: rgb(192, 134, 58);
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    text-shadow: #d14b4b ;
+}
+
+p{
+    font: size 20px;
+}
